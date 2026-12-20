@@ -1,6 +1,6 @@
 # Hi, I'm Kishore 👋
 
-CSE student at SRMIST, Chennai. Coding since I was 12.
+CSE student at SRMIST, Chennai. 
 
 I find small, annoying problems, go far deeper than they deserve,
 and ship the fix on free tiers so it costs ₹0 to run.
