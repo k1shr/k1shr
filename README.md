@@ -1,24 +1,33 @@
-# Hi, I'm Kishore 👋
+<img src="assets/hero.svg" alt="I build things my campus needs" width="100%">
 
-CSE student at SRMIST, Chennai. 
+<img src="assets/stats.svg" alt="Highlights" width="100%">
 
-I find small, annoying problems, go far deeper than they deserve,
-and ship the fix on free tiers so it costs ₹0 to run.
+<img src="assets/h-about.svg" alt="About" width="100%">
 
-### 🔨 Things I've shipped
-| Project | What it does | Stack |
-|---|---|---|
-| [newsdex](https://github.com/k1shr/newsdex) | AI-triaged news feed: an LLM scores headlines 0–10 and only pushes what matters. Web Push written from scratch (RFC 8291/8292). | Python · GitHub Actions · Groq · PWA |
-| [QBsrm](https://qbsrm.pages.dev) | Past papers for ~1,900 SRM subjects, with push alerts when a paper drops | JS · Supabase · Cloudflare Pages |
-| [SRM Lost & Found](https://srmlostfound.netlify.app) | Lost-and-found for all 4 SRM campuses, with secret-question claims and private chat | JS · Supabase · Netlify |
-| [UB Free Classroom Finder](https://github.com/k1shr/ub-empty-rooms) | Live view of empty classrooms from crowdsourced timetables | JS · Firebase · GitHub Pages |
+<img src="assets/about.svg" alt="Why I built them" width="100%">
 
-### 🧰 Tools
-Python · C · JavaScript · HTML/CSS · Supabase/PostgreSQL · Firebase · GitHub Actions · Linux (Arch + Hyprland, btw)
+<img src="assets/h-work.svg" alt="Shipped" width="100%">
 
-### 🔐 Right now
-- Learning C and binary exploitation with HackTheBox Chennai
-- Technical member at dBug Labs, SRM
+<a href="https://k1shr.github.io/newsdex/"><img src="assets/c-newsdex.svg" alt="newsdex" width="100%"></a>
 
-### 📫 Find me
-[LinkedIn](https://www.linkedin.com/in/kishore-kumar-karthikeyan-k/)
+<a href="https://k1shr.github.io/ub-empty-rooms/"><img src="assets/c-ub.svg" alt="UB Free Classroom Finder" width="100%"></a>
+
+<a href="https://srmlostfound.netlify.app"><img src="assets/c-lost.svg" alt="SRM Lost & Found" width="100%"></a>
+
+<a href="https://qbsrm.pages.dev"><img src="assets/c-qbsrm.svg" alt="QBsrm" width="100%"></a>
+
+<img src="assets/h-stack.svg" alt="Toolbox" width="100%">
+
+<img src="assets/stack.svg" alt="Tools" width="100%">
+
+<img src="assets/h-activity.svg" alt="Activity" width="100%">
+
+<img src="https://raw.githubusercontent.com/k1shr/k1shr/output/activity.svg" alt="Contribution stats" width="100%">
+
+<img src="https://raw.githubusercontent.com/k1shr/k1shr/output/snake-dark.svg" alt="Contribution snake" width="100%">
+
+<img src="assets/h-hello.svg" alt="Say hello" width="100%">
+
+<p align="center"><a href="https://k1shr.github.io/Portfolio"><img src="assets/l-portfolio.svg" alt="Portfolio" width="24%"></a><a href="https://linkedin.com/in/kishore-kumar-karthikeyan-k"><img src="assets/l-linkedin.svg" alt="LinkedIn" width="24%"></a><a href="mailto:k1shrtech@gmail.com"><img src="assets/l-email.svg" alt="Email" width="24%"></a><a href="https://github.com/k1shr"><img src="assets/l-github.svg" alt="GitHub" width="24%"></a></p>
+
+<img src="assets/footer.svg" alt="Thanks for scrolling" width="100%">
